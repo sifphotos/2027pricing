@@ -1,0 +1,986 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>pricing guide 2027 · chad lawson photography</title>
+<meta name="description" content="Chad Lawson Photography shoot packages + pricing guide, 2027 edition. Itemized pricing: every dollar accounted for. Atlanta based, available for travel.">
+<meta name="theme-color" content="#0c0c0c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="pricing guide 2027 · chad lawson photography">
+<meta property="og:description" content="Shoot packages + itemized pricing. Book a package or build your own.">
+<meta property="og:image" content="img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/archivo-latin-wdth-italic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Archivo";font-style:normal;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-wdth-normal.woff2) format("woff2-variations"),url(fonts/archivo-latin-wdth-normal.woff2) format("woff2")}
+@font-face{font-family:"Archivo";font-style:italic;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(fonts/archivo-latin-wdth-italic.woff2) format("woff2-variations"),url(fonts/archivo-latin-wdth-italic.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/jetbrains-mono-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format("woff2")}
+:root{
+  --bg:#0c0c0c; --panel:#151110; --panel2:#1b1513; --line:#2e2420; --line2:#3d2f29;
+  --ink:#f2efea; --mute:#a99f98; --dim:#776c65;
+  --rust:#e06a52; --rust-deep:#b3381f; --rust-dark:#672316;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --sans:"Archivo",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:110px}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-stretch:100%;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(90vmax 70vmax at -10% -15%,rgba(103,35,22,.85),rgba(103,35,22,0) 60%),
+             radial-gradient(70vmax 60vmax at 110% 115%,rgba(103,35,22,.55),rgba(103,35,22,0) 60%),var(--bg)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+b,strong{font-weight:650;color:var(--ink)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 22px}
+.mono,.label{font-family:var(--mono);font-size:11.5px;letter-spacing:.02em;text-transform:lowercase}
+.label{color:var(--rust);display:block;margin-bottom:10px}
+.display{font-family:var(--sans);font-weight:850;font-style:italic;font-stretch:125%;letter-spacing:-.02em;line-height:.92;text-transform:lowercase}
+.rust{color:var(--rust)}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:50;background:rgba(12,12,12,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.top-row{display:flex;align-items:center;gap:14px;height:58px}
+.top-row .logo{width:30px;height:auto;flex:none}
+.top-row .brand{font-family:var(--mono);font-size:11.5px;color:var(--mute);white-space:nowrap}
+.top-row .spacer{flex:1}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-size:12px;text-decoration:none;border-radius:999px;padding:9px 15px;border:1px solid var(--rust);color:var(--ink);white-space:nowrap;transition:background .2s,color .2s}
+.btn:hover{background:var(--rust);color:#140a07}
+.btn.solid{background:var(--rust);color:#140a07;font-weight:500}
+.btn.solid:hover{background:var(--ink);border-color:var(--ink)}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 0 10px;margin:0 -4px}
+.nav::-webkit-scrollbar{display:none}
+.nav a{font-family:var(--mono);font-size:11.5px;color:var(--mute);text-decoration:none;padding:5px 10px;border-radius:999px;white-space:nowrap;border:1px solid transparent}
+.nav a:hover,.nav a.on{color:var(--ink);border-color:var(--line2)}
+@media(max-width:560px){.top-row .brand{display:none}.sec-head .num,.pkg-head .num{font-size:46px;-webkit-text-stroke-width:1.2px}.sec-head,.pkg-head{gap:12px}}
+
+/* sections */
+section{padding:84px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:34px;padding-bottom:28px;border-bottom:1px solid var(--line2)}
+.sec-head>div,.pkg-head>div{min-width:0}
+.sec-head h2{font-size:clamp(38px,8.6vw,92px)}
+.sec-head .num{font-family:var(--sans);font-weight:800;font-style:italic;font-stretch:125%;font-size:clamp(54px,11vw,120px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--rust);flex:none}
+.lede{color:var(--mute);max-width:640px;margin-top:16px;font-size:16.5px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}.grid4{grid-template-columns:1fr 1fr}}
+.card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:24px}
+.card.accent{border-left:3px solid var(--rust)}
+.card.hot{background:var(--rust-deep);border-color:var(--rust-deep)}
+.card.hot .label{color:#ffd6c9}
+.card h3{font-family:var(--sans);font-weight:800;font-style:italic;font-stretch:125%;font-size:24px;letter-spacing:-.01em;line-height:1.05;text-transform:lowercase;margin-bottom:6px}
+.big-price{font-family:var(--sans);font-weight:850;font-style:italic;font-stretch:120%;color:var(--rust);font-size:clamp(34px,6vw,48px);line-height:1}
+.big-price small{font-family:var(--mono);font-style:normal;font-weight:400;font-size:12px;color:var(--mute);margin-left:6px;letter-spacing:0}
+.arrow-list{list-style:none;display:grid;gap:9px;margin-top:14px;color:var(--mute);font-size:15px}
+.arrow-list li{padding-left:22px;position:relative}
+.arrow-list li::before{content:"→";position:absolute;left:0;color:var(--rust)}
+.x-list li::before{content:"×";color:var(--dim)}
+.tag{display:inline-block;white-space:nowrap;font-family:var(--mono);font-size:11px;padding:3px 9px;border:1px solid var(--line2);border-radius:999px;color:var(--mute);background:rgba(0,0,0,.25)}
+.tag.r{border-color:var(--rust);color:var(--rust)}
+.photo{border-radius:10px;overflow:hidden;position:relative;background:#1a1412}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo .tag{position:absolute;top:10px;left:10px;background:rgba(12,12,12,.78);color:var(--ink);border-color:rgba(255,255,255,.15)}
+
+/* hero */
+.hero{padding:56px 0 0;border:0}
+.hero .kicker{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:34px}
+.hero h1{font-size:clamp(76px,19vw,210px);line-height:.84}
+.hero h1 .yr{color:var(--rust);display:block}
+.hero .sub{display:flex;flex-wrap:wrap;gap:8px 34px;margin:28px 0 36px;font-size:15px;color:var(--mute)}
+.hero .sub b{text-transform:lowercase}
+.hero-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.hero-strip .photo{aspect-ratio:4/5.3}
+@media(max-width:700px){.hero-strip{grid-template-columns:1fr 1fr}}
+.ticker{margin-top:26px;background:var(--rust-deep);overflow:hidden;white-space:nowrap}
+.ticker-in{display:inline-flex;gap:38px;padding:11px 0;animation:tick 32s linear infinite;font-family:var(--mono);font-size:12px;color:#ffe9e2}
+.ticker-in span::before{content:"●";margin-right:38px;opacity:.65}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker-in{animation:none}}
+.hero-links{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:space-between;padding:16px 0 40px;font-family:var(--mono);font-size:12px;color:var(--mute)}
+.hero-links a{text-decoration:none}
+.hero-links a:hover{color:var(--rust)}
+
+/* about */
+.about{display:grid;grid-template-columns:1.25fr 1fr;gap:34px}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+.about .chadimg{aspect-ratio:1552/828;margin-bottom:22px}
+.about p{color:var(--mute);margin-bottom:14px;font-size:16.5px}
+.glance{list-style:none}
+.glance li{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.glance li:first-child{padding-top:0}
+.glance .k{font-size:14px}
+.glance .k small{display:block;color:var(--dim);font-size:12.5px}
+.glance .v{font-weight:800;font-style:italic;font-stretch:120%;text-align:right;font-size:15px;text-transform:lowercase}
+.work{margin-top:34px}
+.work .photo{aspect-ratio:4/5}
+
+/* ledger */
+.ledger{list-style:none;margin-top:12px}
+.ledger li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ledger .k{font-size:14.5px}
+.ledger .k small{display:block;color:var(--dim);font-family:var(--mono);font-size:11px;margin-top:2px}
+.ledger .v{font-weight:800;font-style:italic;font-stretch:118%;font-size:20px;white-space:nowrap}
+.ledger .v.inc{color:var(--rust);font-size:15px}
+.ledger li.total{border-bottom:0;padding-top:18px}
+.ledger li.total .v{color:var(--rust);font-size:clamp(30px,5vw,40px)}
+.ledger.small .v{font-size:15px}
+.tryit{margin-top:22px;display:flex;gap:18px;align-items:flex-start}
+.tryit h3{flex:none}
+.tryit p{color:var(--mute);font-size:15px}
+.points{margin-top:22px}
+.points h4{font-weight:800;font-style:italic;font-stretch:120%;font-size:19px;line-height:1.1;text-transform:lowercase;margin-bottom:8px}
+.points p{color:var(--mute);font-size:14.5px}
+.flatprice{font-weight:850;font-style:italic;font-stretch:120%;font-size:clamp(48px,8vw,68px);text-align:center;padding:26px 0 6px}
+.flatnote{text-align:center;color:var(--dim);font-family:var(--mono);font-size:11.5px;margin-bottom:18px}
+
+/* formula */
+.formula{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:14px;align-items:stretch}
+.formula .plus{align-self:center;font-size:34px;color:var(--mute);font-weight:300}
+@media(max-width:860px){.formula{grid-template-columns:1fr}.formula .plus{text-align:center;font-size:26px;line-height:1}}
+.yourprice{display:flex;flex-wrap:wrap;align-items:center;gap:10px 30px;margin:34px 0 30px}
+.yourprice .display{font-size:clamp(40px,7vw,64px)}
+.yourprice p{color:var(--mute);max-width:440px}
+.included{columns:2;column-gap:28px;list-style:none;margin-top:6px}
+.included li{break-inside:avoid;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);position:relative;color:var(--mute);font-size:15px}
+.included li::before{content:"→";position:absolute;left:0;color:var(--rust)}
+@media(max-width:700px){.included{columns:1}}
+
+/* table */
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -22px;padding:0 22px}
+table.pk{width:100%;min-width:640px;border-collapse:collapse}
+table.pk th,table.pk td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);vertical-align:bottom;font-size:14.5px}
+table.pk thead th{font-weight:800;font-style:italic;font-stretch:122%;font-size:18px;line-height:1;text-transform:lowercase;vertical-align:bottom}
+table.pk thead th small{display:block;font-family:var(--mono);font-style:normal;font-weight:400;font-size:11px;color:var(--rust);margin-bottom:6px;letter-spacing:0}
+table.pk th[scope=row]{font-weight:400;color:var(--ink);position:sticky;left:-22px;background:var(--bg);z-index:1;min-width:150px}
+table.pk th[scope=row] small{display:block;color:var(--dim);font-size:12px}
+table.pk td{color:var(--mute)}
+table.pk td.p{font-weight:850;font-style:italic;font-stretch:118%;font-size:21px;color:var(--rust)}
+table.pk tr.grp th{padding-top:26px;font-family:var(--mono);font-weight:400;font-size:11.5px;color:var(--rust);border-bottom:0;text-transform:lowercase}
+.note-band{margin-top:22px;background:var(--rust-deep);color:#fff0ea;border-radius:10px;padding:13px 18px;font-size:14.5px}
+.fine{color:var(--dim);font-size:14px;margin-top:12px}
+
+/* package pages */
+.pkg{padding:44px 0;border-top:1px solid var(--line)}
+.pkg:first-of-type{border-top:0;padding-top:0}
+.pkg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:26px}
+.pkg-head h3{font-size:clamp(36px,7.5vw,78px)}
+.pkg-head .num{font-weight:800;font-style:italic;font-stretch:125%;font-size:clamp(48px,9vw,96px);line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--rust)}
+.pkg-top{display:grid;grid-template-columns:340px 1fr;gap:30px}
+.pkg-top .photo{aspect-ratio:4/5}
+.pkg-top .intro{color:var(--mute);font-size:16.5px;margin-bottom:20px}
+.pkg-bottom{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;margin-top:30px}
+@media(max-width:860px){.pkg-top,.pkg-bottom{grid-template-columns:1fr}.pkg-top .photo{max-width:420px}}
+.choose{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.choose .opt{border:1px solid var(--line2);border-radius:12px;padding:14px 16px;background:var(--panel)}
+.choose .opt.main{grid-column:1/-1;border-color:var(--rust)}
+.choose .opt .k{font-size:14px}
+.choose .opt .k small{display:block;color:var(--dim);font-size:12px}
+.choose .opt .v{font-weight:850;font-style:italic;font-stretch:118%;font-size:30px;margin-top:6px}
+.choose .opt.main .v{color:var(--rust)}
+.mini-h{font-family:var(--mono);font-size:11.5px;color:var(--rust);margin:22px 0 4px;display:block}
+
+/* build your own */
+.menu h4{font-family:var(--mono);font-weight:400;font-size:11.5px;color:var(--rust);margin:22px 0 2px}
+.menu h4:first-child{margin-top:0}
+.ex .card{padding:20px}
+.ex .card+.card{margin-top:14px}
+.ex .head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.ex .head h3{margin:0}
+.ex .head .big-price{font-size:28px}
+.ex .meta{font-family:var(--mono);font-size:11px;color:var(--dim);margin:4px 0 6px}
+
+/* estimator */
+.est{margin-top:34px;display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+@media(max-width:860px){.est{grid-template-columns:1fr}}
+.field{padding:14px 0;border-bottom:1px solid var(--line)}
+.field:last-child{border:0}
+.field .row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.field label{font-size:14.5px}
+.field label small{display:block;color:var(--dim);font-size:12px}
+.step{display:inline-flex;align-items:center;border:1px solid var(--line2);border-radius:999px;overflow:hidden;flex:none}
+.step button{background:none;border:0;color:var(--ink);width:40px;height:38px;font-size:18px;cursor:pointer}
+.step button:hover{background:var(--line)}
+.step output{min-width:64px;text-align:center;font-family:var(--mono);font-size:13px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.tog{font-family:var(--mono);font-size:12px;background:none;border:1px solid var(--line2);color:var(--mute);border-radius:999px;padding:8px 13px;cursor:pointer}
+.seg button.on,.tog.on{border-color:var(--rust);color:var(--ink);background:rgba(224,106,82,.14)}
+.est-out .ledger .v{font-size:16px}
+.est-out .ledger li.total .v{font-size:clamp(34px,6vw,46px)}
+.est-out .fine{font-size:13px}
+
+/* photos two ways */
+.decide{list-style:none;margin-top:8px}
+.decide li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--mute)}
+.both{display:flex;gap:20px;align-items:flex-start;margin-top:18px}
+.both p{color:var(--mute);font-size:15px}
+.strip{border-radius:10px;overflow:hidden;margin-top:14px}
+.style-row{margin-top:34px}
+.style-row .hd{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;align-items:end}
+.style-row .hd h3{font-size:clamp(26px,4.6vw,40px)}
+.style-row .hd p{color:var(--mute);font-size:15px;max-width:520px}
+@media(max-width:700px){.style-row .hd{grid-template-columns:1fr}}
+.stripscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px -22px 0;padding:0 22px}
+.stripscroll img{max-width:none;height:clamp(220px,42vw,400px);width:auto;border-radius:10px}
+@media(min-width:861px){.stripscroll img{max-width:100%;width:100%!important;height:auto!important}}
+
+/* gallery compare */
+table.cmp{width:100%;border-collapse:collapse;margin-top:6px}
+table.cmp th,table.cmp td{padding:12px 8px;border-bottom:1px solid var(--line);font-size:14.5px;text-align:left;vertical-align:top}
+table.cmp thead th{font-family:var(--mono);font-weight:400;font-size:11.5px;color:var(--dim)}
+table.cmp td.y{color:var(--rust);white-space:nowrap}
+table.cmp td.n{color:var(--dim);white-space:nowrap}
+table.cmp td:first-child{color:var(--ink)}
+@media(max-width:560px){table.cmp th,table.cmp td{font-size:13.5px;padding:11px 4px}table.cmp td.y,table.cmp td.n{font-size:12.5px}}
+.gal{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:14px}
+.gal .photo{aspect-ratio:4/5}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,1fr)}.gal .photo:last-child{grid-column:1/-1;aspect-ratio:16/10}}
+
+/* studio + faq */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+details{border-bottom:1px solid var(--line)}
+details summary{cursor:pointer;list-style:none;padding:17px 34px 17px 0;font-weight:650;font-size:16px;position:relative}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";position:absolute;right:4px;top:13px;font-size:22px;color:var(--rust);font-weight:300;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mute);font-size:15px;padding:0 0 18px}
+
+/* booking */
+.steps{list-style:none;counter-reset:s}
+.steps li{display:grid;grid-template-columns:62px 170px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.steps .n{font-weight:850;font-style:italic;font-stretch:122%;font-size:24px;color:var(--rust)}
+.steps .t{font-weight:700;font-size:16.5px}
+.steps .d{color:var(--mute);font-size:15px}
+@media(max-width:700px){.steps li{grid-template-columns:48px 1fr}.steps .d{grid-column:2}}
+.cta{padding:90px 0 60px;border:0}
+.cta-grid{display:grid;grid-template-columns:1fr 240px;gap:30px;align-items:end}
+@media(max-width:700px){.cta-grid{grid-template-columns:1fr}.cta-grid .photo{max-width:260px}}
+.cta h2{font-size:clamp(44px,8.4vw,104px)}
+.cta-grid>*{min-width:0}
+.cta h2 .dot{color:var(--rust)}
+.cta .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-family:var(--mono);font-size:11.5px;color:var(--dim)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center}
+footer img{width:22px;display:inline-block;vertical-align:middle;margin-right:10px}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+@media print{.top,.ticker,.est{display:none}body::before{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <a href="#top" aria-label="top"><img class="logo" src="img/logo.png" alt="chad lawson photography"></a>
+      <span class="brand">chad lawson photography · pricing guide 2027</span>
+      <span class="spacer"></span>
+      <a class="btn" href="chad-lawson-pricing-guide-2027.pdf" download>download pdf ↓</a>
+      <a class="btn solid" href="mailto:booking@chadlawson.info?subject=Booking%20inquiry">book</a>
+    </div>
+    <nav class="nav" aria-label="sections">
+      <a href="#about">about</a>
+      <a href="#itemized">why itemized</a>
+      <a href="#formula">the formula</a>
+      <a href="#packages">packages</a>
+      <a href="#custom">build your own</a>
+      <a href="#photos">your photos</a>
+      <a href="#edit-style">edit style</a>
+      <a href="#gallery">full gallery</a>
+      <a href="#studio">studio + faq</a>
+      <a href="#booking">booking</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- cover -->
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">
+      <span class="label" style="margin:0">chad lawson photography · shoot packages + pricing guide</span>
+      <span class="tag">2027 edition</span>
+    </div>
+    <h1 class="display">pricing<br>guide<span class="yr">2027.</span></h1>
+    <div class="sub">
+      <span><b>commercial + editorial</b> · fashion, beauty, hair, lifestyle</span>
+      <span><b>home base: atlanta</b> · available for travel</span>
+    </div>
+    <div class="hero-strip">
+      <div class="photo"><img src="img/cover-1.jpg" alt="" fetchpriority="high"></div>
+      <div class="photo"><img src="img/cover-2.jpg" alt=""></div>
+      <div class="photo"><img src="img/cover-3.jpg" alt=""></div>
+      <div class="photo"><img src="img/cover-4.jpg" alt=""></div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="ticker-in">
+    <span>itemized pricing</span><span>every dollar accounted for</span><span>book a package or build your own</span><span>pro edits or full gallery or both</span>
+    <span>itemized pricing</span><span>every dollar accounted for</span><span>book a package or build your own</span><span>pro edits or full gallery or both</span>
+  </div></div>
+  <div class="wrap hero-links">
+    <a href="https://www.chadlawson.photos">www.chadlawson.photos</a>
+    <a href="https://instagram.com/chadlawsonphotos">@chadlawsonphotos</a>
+    <a href="mailto:booking@chadlawson.info">booking@chadlawson.info</a>
+  </div>
+</section>
+
+<!-- 01 about -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">01 · about</span><h2 class="display">hello,<br>i'm chad.</h2></div>
+      <span class="num">01</span>
+    </div>
+    <div class="about">
+      <div class="reveal">
+        <div class="photo chadimg"><img src="img/chad.jpg" alt="Chad Lawson" loading="lazy"><span class="tag">chad lawson · photographer + creative producer</span></div>
+        <p>I'm Chad, a photographer and creative producer. Atlanta is my home base, but I'll travel wherever the shoot calls for. I create visual art for brands and artists, and I'm also open to projects with concepts that align with my aesthetic: entrepreneurs, influencers, models, maternity, and other concepts with a clear point of view.</p>
+        <p>My work has run in <b>Essence</b>, <b>Rolling Stone</b>, and <b>Ebony</b>, on billboards and album covers, and for brands like <b>PrettyLittleThing</b> and <b>Kiss Hair</b>. Bring me the idea. I'll bring the look, the polish, and the plan to pull it off.</p>
+      </div>
+      <div class="reveal">
+        <span class="label">at a glance</span>
+        <ul class="glance">
+          <li><span class="k">i shoot for<small>commercial + editorial work</small></span><span class="v">brands · artists</span></li>
+          <li><span class="k">also open to<small>projects with concepts that align with my aesthetic</small></span><span class="v">entrepreneurs · influencers · models · maternity · personal concepts</span></li>
+          <li><span class="k">home base<small>available for travel, anywhere</small></span><span class="v">atlanta, ga</span></li>
+          <li><span class="k">my studio<small>cyc wall, glam stations, changing booth</small></span><span class="v">700 sq ft</span></li>
+          <li><span class="k">the standard<small>my personal brand, on every job</small></span><span class="v">don't miss.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="work reveal">
+      <span class="label">selected work</span>
+      <div class="grid4">
+        <div class="photo"><img src="img/work-1.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/work-2.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/work-3.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/work-4.jpg" alt="" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 why itemized -->
+<section id="itemized">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">02 · how i price</span><h2 class="display">why<br>itemized.</h2>
+        <p class="lede">Most photographers hand you a package with one number on it. I do it differently: every quote is broken into the actual pieces of your shoot, so you know exactly what you're paying for.</p></div>
+      <span class="num">02</span>
+    </div>
+    <div class="grid2">
+      <div class="card reveal">
+        <span class="label" style="color:var(--dim)">what you usually get</span>
+        <h3>a flat package.</h3>
+        <div class="flatprice">$1,400</div>
+        <div class="flatnote">"the gold package" · 3 hours · 10 photos</div>
+        <ul class="arrow-list x-list">
+          <li>Where does the $1,400 actually go?</li>
+          <li>What if you only need 6 photos?</li>
+          <li>What does one more hour cost?</li>
+          <li>Is the price set by the work, or by a guess?</li>
+        </ul>
+      </div>
+      <div class="card accent reveal">
+        <span class="label">how i do it</span>
+        <h3>an itemized quote.</h3>
+        <ul class="ledger">
+          <li><span class="k">photographer<small>3 hrs × $300</small></span><span class="v">$900</span></li>
+          <li><span class="k">photo assistant<small>4 hrs × $25</small></span><span class="v">$100</span></li>
+          <li><span class="k">pro edits<small>10 images × $40</small></span><span class="v">$400</span></li>
+          <li class="total"><span class="k">total</span><span class="v">$1,400</span></li>
+        </ul>
+        <p style="color:var(--mute);font-size:15px;margin-top:6px">Same budget. Except now you can see every dollar, and you can change any line.</p>
+      </div>
+    </div>
+    <div class="card accent tryit reveal">
+      <h3>try it.</h3>
+      <p>Only need <b>6 edits</b> instead of 10? Take off 4 × $40 = $160, and your shoot is <b>$1,240</b>. Need one more hour? Add the photographer and assistant for that hour: <b>+$325</b>. No mystery math, no waiting on me to re-quote.</p>
+    </div>
+    <div class="grid3 points reveal">
+      <div><h4>you see every dollar.</h4><p>Time, crew, and photos are each priced on their own line, so nothing is buried and nothing is padded.</p></div>
+      <div><h4>you only pay for what you use.</h4><p>Need more edits, fewer edits, or none at all? The price moves with you, line by line.</p></div>
+      <div><h4>you can price it yourself.</h4><p>My rates are right here in this guide. Add an hour, add edits, add a gallery, and you'll know the total before you ask.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 formula -->
+<section id="formula">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">03 · the formula</span><h2 class="display">time + team<br>+ photos.</h2>
+        <p class="lede">Every shoot I book, packages included, is built from the same three pieces. Learn these and you can read, or build, any quote.</p></div>
+      <span class="num">03</span>
+    </div>
+    <div class="formula reveal">
+      <div class="card accent">
+        <span class="label">01 · time</span><h3>time.</h3>
+        <div class="big-price">$300<small>per hour</small></div>
+        <ul class="arrow-list">
+          <li>My time behind the camera, start to finish</li>
+          <li><b>1.5 hour minimum</b> for every booking (<b>4 hours when I travel to you</b>)</li>
+          <li>Book in half-hour steps after that</li>
+        </ul>
+      </div>
+      <div class="plus">+</div>
+      <div class="card accent">
+        <span class="label">02 · team</span><h3>team.</h3>
+        <div class="big-price">$25<small>per hour, per assistant</small></div>
+        <ul class="arrow-list">
+          <li>Billed for your shoot time plus 1 hour for setup and breakdown</li>
+          <li>Lighting tech: <b>$750 flat</b> for the day</li>
+          <li>Solo sessions need no team</li>
+        </ul>
+      </div>
+      <div class="plus">+</div>
+      <div class="card accent">
+        <span class="label">03 · photos</span><h3>photos.</h3>
+        <div class="big-price">$40<small>per pro edit</small></div>
+        <ul class="arrow-list">
+          <li>Or the <b>full gallery</b> at $150 per shoot hour</li>
+          <li>Or both. <a href="#photos">Explained here</a></li>
+          <li>Edit counts are never a minimum</li>
+        </ul>
+      </div>
+    </div>
+    <div class="yourprice reveal">
+      <span class="display">= your price.</span>
+      <p>That's the whole system. The packages in this guide use these exact rates, so you can always see how a package price was built, and change it.</p>
+    </div>
+    <div class="reveal">
+      <span class="label">included on every booking, at no cost</span>
+      <ul class="included">
+        <li><b>Pre-production call</b> to lock in vision, wardrobe, and shot list</li>
+        <li><b>30 minutes of prep time</b> in my studio before we start</li>
+        <li><b>Live review</b> on a monitor and laptop during in-studio shoots</li>
+        <li><b>Watermarked proofing gallery</b> of the whole shoot</li>
+        <li><b>Basic usage rights:</b> social, website, press, digital promo</li>
+        <li><b>Digi cam BTS photos + unedited 4K BTS footage</b> with a minimum 3-hour shoot</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 04 packages at a glance + 05 packages -->
+<section id="packages">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">04 · the packages</span><h2 class="display">packages<br>at a glance.</h2>
+        <p class="lede">Four starting points, built from the formula. Book one as is, or use it as a base and adjust the hours, edits, or gallery to fit.</p></div>
+      <span class="num">04</span>
+    </div>
+    <div class="tscroll reveal">
+      <table class="pk">
+        <thead><tr><th scope="col"></th>
+          <th scope="col"><small>01</small><a href="#solo" style="text-decoration:none">solo session</a></th>
+          <th scope="col"><small>02</small><a href="#essentials" style="text-decoration:none">essentials</a></th>
+          <th scope="col"><small>03</small><a href="#elevated" style="text-decoration:none">elevated</a></th>
+          <th scope="col"><small>04</small><a href="#full-production" style="text-decoration:none">full production</a></th></tr></thead>
+        <tbody>
+          <tr><th scope="row">shoot time</th><td>1.5 hrs</td><td>3 hrs</td><td>4 hrs</td><td>8 hrs</td></tr>
+          <tr><th scope="row">team</th><td>just me</td><td>+ 1 assistant</td><td>+ 2 assistants</td><td>+ 2 assistants<br>+ lighting tech</td></tr>
+          <tr><th scope="row">best for</th><td>1 to 2 models</td><td>1 to 3 models</td><td>1 to 4 models</td><td>multiple setups</td></tr>
+          <tr><th scope="row">pro edits<small>suggested starting point</small></th><td>5 edits</td><td>10 edits</td><td>10 edits</td><td>10 edits</td></tr>
+          <tr class="grp"><th colspan="5" scope="rowgroup">choose how your photos come back</th></tr>
+          <tr><th scope="row">with pro edits<small>the package as listed</small></th><td class="p">$650</td><td class="p">$1,400</td><td class="p">$1,850</td><td class="p">$4,000</td></tr>
+          <tr><th scope="row">with full gallery<small>instead of pro edits</small></th><td class="p">$675</td><td class="p">$1,450</td><td class="p">$2,050</td><td class="p">$4,800</td></tr>
+          <tr><th scope="row">with both<small>pro edits + full gallery</small></th><td class="p">$875</td><td class="p">$1,850</td><td class="p">$2,450</td><td class="p">$5,200</td></tr>
+          <tr class="grp"><th colspan="5" scope="rowgroup">want it longer?</th></tr>
+          <tr><th scope="row">each extra hour<small>photographer + the package team</small></th><td>+$300</td><td>+$325</td><td>+$350</td><td>+$350</td></tr>
+          <tr><th scope="row">+ full gallery hour<small>only if you chose the gallery</small></th><td>+$150</td><td>+$150</td><td>+$150</td><td>+$150</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="note-band reveal">● Edit counts are just a starting point, never a minimum. Add or remove pro edits at $40 each, in any package.</div>
+    <p class="fine">Package hours and team are set. Want less time or a smaller crew? <a href="#custom">Build your own</a>. Pro edits vs full gallery: <a href="#photos">see here</a>.</p>
+  </div>
+</section>
+
+<section id="package-details" style="padding-top:60px">
+  <div class="wrap">
+
+    <!-- 01 solo -->
+    <article class="pkg" id="solo">
+      <div class="pkg-head reveal"><div><span class="label">05 · package 1</span><h3 class="display">the<br>solo session.</h3></div><span class="num">01</span></div>
+      <div class="pkg-top reveal">
+        <div class="photo"><img src="img/solo.jpg" alt="" loading="lazy"><span class="tag">1.5 hrs · just me</span></div>
+        <div>
+          <p class="intro">The easiest way to work with me. A focused 1.5-hour session with just me behind the camera: no crew, no production build, just clean, polished images. Think of it as a photo session, not a production day.</p>
+          <div class="grid2">
+            <div><span class="mini-h" style="margin-top:0">this is for you if</span><ul class="arrow-list"><li>You're camera-ready, no warmup needed</li><li>One or two clear looks</li><li>1 to 2 models</li><li>A short, focused shot list</li></ul></div>
+            <div><span class="mini-h" style="margin-top:0">look elsewhere if</span><ul class="arrow-list x-list"><li>You need a crew or assistants</li><li>Lots of looks or wardrobe changes</li><li>Dramatic or complex lighting</li><li>A big shot list</li></ul></div>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-bottom reveal">
+        <div><span class="mini-h">where every dollar goes</span>
+          <ul class="ledger">
+            <li><span class="k">photographer<small>1.5 hrs × $300</small></span><span class="v">$450</span></li>
+            <li><span class="k">pro edits<small>5 images × $40 · suggested, change anytime</small></span><span class="v">$200</span></li>
+            <li><span class="k">30 min prep time<small>in my studio</small></span><span class="v inc">included</span></li>
+            <li class="total"><span class="k">package total</span><span class="v">$650</span></li>
+          </ul></div>
+        <div><span class="mini-h">choose how your photos come back</span>
+          <div class="choose">
+            <div class="opt main"><div class="k">pro edits<small>5 fully retouched images</small></div><div class="v">$650</div></div>
+            <div class="opt"><div class="k">full gallery<small>instead of edits · +$225 − $200</small></div><div class="v">$675</div></div>
+            <div class="opt"><div class="k">both<small>edits + gallery</small></div><div class="v">$875</div></div>
+          </div>
+          <span class="mini-h">make it yours</span>
+          <ul class="arrow-list"><li>Add an hour: <b>+$300</b> (+$150 with gallery)</li><li>Add or remove pro edits: <b>$40 each</b></li><li>Rush editing: <b>available</b>, priced by how many images and how detailed</li></ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02 essentials -->
+    <article class="pkg" id="essentials">
+      <div class="pkg-head reveal"><div><span class="label">05 · package 2</span><h3 class="display">essentials.</h3></div><span class="num">02</span></div>
+      <div class="pkg-top reveal">
+        <div class="photo"><img src="img/essentials.jpg" alt="" loading="lazy"><span class="tag">3 hrs · 1 assistant</span></div>
+        <div>
+          <p class="intro">High quality and cost-effective for simple, focused shoots. Three hours with me and one assistant, ideal for clean concepts and short shot lists.</p>
+          <div class="grid2">
+            <div><span class="mini-h" style="margin-top:0">this is for you if</span><ul class="arrow-list"><li>Clean, professional visuals</li><li>A simple, efficient concept</li><li>1 to 3 models</li><li>Minimal lighting changes</li></ul></div>
+            <div><span class="mini-h" style="margin-top:0">look elsewhere if</span><ul class="arrow-list x-list"><li>Lots of hair and makeup changes</li><li>A complex or technical concept</li><li>Several dramatic lighting setups</li><li>A large shot list</li></ul></div>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-bottom reveal">
+        <div><span class="mini-h">where every dollar goes</span>
+          <ul class="ledger">
+            <li><span class="k">photographer<small>3 hrs × $300</small></span><span class="v">$900</span></li>
+            <li><span class="k">photo assistant<small>1 × 4 hrs × $25 · includes setup</small></span><span class="v">$100</span></li>
+            <li><span class="k">pro edits<small>10 images × $40 · suggested, change anytime</small></span><span class="v">$400</span></li>
+            <li><span class="k">digi cam bts photos + 4k bts footage<small>shot by your assistant · on your drive at wrap</small></span><span class="v inc">included</span></li>
+            <li><span class="k">30 min prep time<small>in my studio</small></span><span class="v inc">included</span></li>
+            <li class="total"><span class="k">package total</span><span class="v">$1,400</span></li>
+          </ul></div>
+        <div><span class="mini-h">choose how your photos come back</span>
+          <div class="choose">
+            <div class="opt main"><div class="k">pro edits<small>10 fully retouched images</small></div><div class="v">$1,400</div></div>
+            <div class="opt"><div class="k">full gallery<small>instead of edits · +$450 − $400</small></div><div class="v">$1,450</div></div>
+            <div class="opt"><div class="k">both<small>edits + gallery</small></div><div class="v">$1,850</div></div>
+          </div>
+          <span class="mini-h">make it yours</span>
+          <ul class="arrow-list"><li>Add an hour: <b>+$325</b> (+$150 with gallery)</li><li>Add or remove pro edits: <b>$40 each</b></li><li>Rush editing: <b>available</b>, priced by how many images and how detailed</li></ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03 elevated -->
+    <article class="pkg" id="elevated">
+      <div class="pkg-head reveal"><div><span class="label">05 · package 3</span><h3 class="display">elevated.</h3></div><span class="num">03</span></div>
+      <div class="pkg-top reveal">
+        <div class="photo"><img src="img/elevated.jpg" alt="" loading="lazy"><span class="tag">4 hrs · 2 assistants</span></div>
+        <div>
+          <p class="intro">More time and a smoother flow on set. Four hours with me and two assistants, for polished concepts, moderate shot lists, and more looks without going full production.</p>
+          <div class="grid2">
+            <div><span class="mini-h" style="margin-top:0">this is for you if</span><ul class="arrow-list"><li>You need more than 3 hours</li><li>A clean concept with more refinement</li><li>1 to 4 models</li><li>Smoother pacing, fewer bottlenecks</li></ul></div>
+            <div><span class="mini-h" style="margin-top:0">look elsewhere if</span><ul class="arrow-list x-list"><li>Advanced, highly technical lighting builds</li><li>Multiple locations or backdrops</li><li>A campaign-level, complex shoot</li></ul></div>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-bottom reveal">
+        <div><span class="mini-h">where every dollar goes</span>
+          <ul class="ledger">
+            <li><span class="k">photographer<small>4 hrs × $300</small></span><span class="v">$1,200</span></li>
+            <li><span class="k">photo assistants (2)<small>2 × 5 hrs × $25 · includes setup</small></span><span class="v">$250</span></li>
+            <li><span class="k">pro edits<small>10 images × $40 · suggested, change anytime</small></span><span class="v">$400</span></li>
+            <li><span class="k">digi cam bts photos + 4k bts footage<small>shot by your assistant · on your drive at wrap</small></span><span class="v inc">included</span></li>
+            <li><span class="k">30 min prep time<small>in my studio</small></span><span class="v inc">included</span></li>
+            <li class="total"><span class="k">package total</span><span class="v">$1,850</span></li>
+          </ul></div>
+        <div><span class="mini-h">choose how your photos come back</span>
+          <div class="choose">
+            <div class="opt main"><div class="k">pro edits<small>10 fully retouched images</small></div><div class="v">$1,850</div></div>
+            <div class="opt"><div class="k">full gallery<small>instead of edits · +$600 − $400</small></div><div class="v">$2,050</div></div>
+            <div class="opt"><div class="k">both<small>edits + gallery</small></div><div class="v">$2,450</div></div>
+          </div>
+          <span class="mini-h">make it yours</span>
+          <ul class="arrow-list"><li>Add an hour: <b>+$350</b> (+$150 with gallery)</li><li>Add or remove pro edits: <b>$40 each</b></li><li>Rush editing: <b>available</b>, priced by how many images and how detailed</li></ul>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04 full production -->
+    <article class="pkg" id="full-production">
+      <div class="pkg-head reveal"><div><span class="label">05 · package 4</span><h3 class="display">full<br>production.</h3></div><span class="num">04</span></div>
+      <div class="pkg-top reveal">
+        <div class="photo"><img src="img/full-production.jpg" alt="" loading="lazy"><span class="tag">8 hrs · full crew</span></div>
+        <div>
+          <p class="intro">Full-scale production for complex concepts and big shot lists. A full 8-hour day with me, two assistants, and a dedicated lighting tech, built for campaign-level content.</p>
+          <div class="grid2">
+            <div><span class="mini-h" style="margin-top:0">this is for you if</span><ul class="arrow-list"><li>A full day with multiple glam + wardrobe changes</li><li>Several lighting setups or set changes</li><li>A large, detailed shot list</li><li>Maximum control on set</li></ul></div>
+            <div><span class="mini-h" style="margin-top:0">look elsewhere if</span><ul class="arrow-list x-list"><li>The shoot fits in half a day</li><li>You don't need lighting management</li><li>No need for full production support</li></ul></div>
+          </div>
+        </div>
+      </div>
+      <div class="pkg-bottom reveal">
+        <div><span class="mini-h">where every dollar goes</span>
+          <ul class="ledger">
+            <li><span class="k">photographer<small>8 hrs × $300</small></span><span class="v">$2,400</span></li>
+            <li><span class="k">photo assistants (2)<small>2 × 9 hrs × $25 · includes setup</small></span><span class="v">$450</span></li>
+            <li><span class="k">lighting technician<small>flat rate for the day</small></span><span class="v">$750</span></li>
+            <li><span class="k">pro edits<small>10 images × $40 · suggested, change anytime</small></span><span class="v">$400</span></li>
+            <li><span class="k">digi cam bts photos + 4k bts footage<small>shot by your assistant · on your drive at wrap</small></span><span class="v inc">included</span></li>
+            <li class="total"><span class="k">package total</span><span class="v">$4,000</span></li>
+          </ul></div>
+        <div><span class="mini-h">choose how your photos come back</span>
+          <div class="choose">
+            <div class="opt main"><div class="k">pro edits<small>10 fully retouched images</small></div><div class="v">$4,000</div></div>
+            <div class="opt"><div class="k">full gallery<small>instead of edits · +$1,200 − $400</small></div><div class="v">$4,800</div></div>
+            <div class="opt"><div class="k">both<small>edits + gallery</small></div><div class="v">$5,200</div></div>
+          </div>
+          <span class="mini-h">make it yours</span>
+          <ul class="arrow-list"><li>Add an hour: <b>+$350</b> (+$150 with gallery)</li><li>Add or remove pro edits: <b>$40 each</b></li><li>Rush editing: <b>available</b>, priced by how many images and how detailed</li></ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- 06 build your own -->
+<section id="custom">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">06 · custom</span><h2 class="display">build your<br>own.</h2>
+        <p class="lede">None of the packages fit? Build your shoot line by line from the menu. Everything here is priced the same way the packages are.</p></div>
+      <span class="num">06</span>
+    </div>
+    <div class="grid2">
+      <div class="menu reveal">
+        <h4>time + team</h4>
+        <ul class="ledger small">
+          <li><span class="k">Photographer<small>1.5 hr minimum</small></span><span class="v">$300 / hr</span></li>
+          <li><span class="k">Photo assistant<small>shoot time + 1 hr</small></span><span class="v">$25 / hr</span></li>
+          <li><span class="k">Lighting technician<small>per shoot day</small></span><span class="v">$750 flat</span></li>
+          <li><span class="k">Digital tech, set design, creative direction<small>per project</small></span><span class="v">quoted</span></li>
+        </ul>
+        <h4>photos</h4>
+        <ul class="ledger small">
+          <li><span class="k">Pro edit<small>full retouch</small></span><span class="v">$40 each</span></li>
+          <li><span class="k">Hair campaign edit<small>detailed hair work</small></span><span class="v">$50 each</span></li>
+          <li><span class="k">Ecom edit<small>clean product + model</small></span><span class="v">$25 each</span></li>
+          <li><span class="k">Full gallery, light retouch<small>every keeper</small></span><span class="v">$150 / shoot hr</span></li>
+          <li><span class="k">Single RAW or high-res file<small>unedited</small></span><span class="v">$10 each</span></li>
+          <li><span class="k">Full session, every JPEG + RAW<small>flash drive at wrap</small></span><span class="v">$1,000 flat</span></li>
+        </ul>
+        <h4>speed + space + extras</h4>
+        <ul class="ledger small">
+          <li><span class="k">Rush editing<small>by image count + detail, just ask</small></span><span class="v">varies</span></li>
+          <li><span class="k">3,000 sq ft production studio<small>glam room + client lounge</small></span><span class="v">$100 / hr</span></li>
+          <li><span class="k">Hard drive for BTS footage<small>if you don't bring one</small></span><span class="v">$105</span></li>
+          <li><span class="k">Short video, extended usage<small>after a quick call</small></span><span class="v">quoted</span></li>
+        </ul>
+      </div>
+      <div class="ex reveal">
+        <span class="label">three real examples</span>
+        <div class="card">
+          <div class="head"><h3>content day.</h3><span class="big-price">$995</span></div>
+          <div class="meta">2 hrs · 1 assistant · 8 pro edits</div>
+          <ul class="ledger small"><li><span class="k">2 hrs × $300</span><span class="v">$600</span></li><li><span class="k">3 hrs × $25</span><span class="v">$75</span></li><li><span class="k">8 × $40</span><span class="v">$320</span></li></ul>
+        </div>
+        <div class="card">
+          <div class="head"><h3>content library.</h3><span class="big-price">$1,800</span></div>
+          <div class="meta">4 hrs · no assistant · full gallery</div>
+          <ul class="ledger small"><li><span class="k">4 hrs × $300</span><span class="v">$1,200</span></li><li><span class="k">full gallery, 4 hrs × $150</span><span class="v">$600</span></li></ul>
+        </div>
+        <div class="card">
+          <div class="head"><h3>all the files.</h3><span class="big-price">$3,625</span></div>
+          <div class="meta">8 hrs · 1 assistant · no edits · every file</div>
+          <ul class="ledger small"><li><span class="k">8 hrs × $300</span><span class="v">$2,400</span></li><li><span class="k">9 hrs × $25</span><span class="v">$225</span></li><li><span class="k">full session delivery</span><span class="v">$1,000</span></li></ul>
+        </div>
+        <p class="fine">Send me your hours, team, and photo choice, and I'll confirm it with a written quote.</p>
+      </div>
+    </div>
+
+    <!-- estimator -->
+    <div class="est reveal" id="estimator">
+      <div class="card">
+        <span class="label">price it yourself</span>
+        <h3>build your shoot.</h3>
+        <div class="field"><div class="row"><label>shoot time<small>1.5 hr minimum, half-hour steps</small></label>
+          <div class="step"><button type="button" data-k="hrs" data-d="-0.5" aria-label="less time">−</button><output id="o-hrs">2 hrs</output><button type="button" data-k="hrs" data-d="0.5" aria-label="more time">+</button></div></div></div>
+        <div class="field"><div class="row"><label>photo assistants<small>shoot time + 1 hr each</small></label>
+          <div class="step"><button type="button" data-k="ast" data-d="-1" aria-label="fewer assistants">−</button><output id="o-ast">1</output><button type="button" data-k="ast" data-d="1" aria-label="more assistants">+</button></div></div></div>
+        <div class="field"><div class="row"><label>lighting technician<small>$750 flat for the day</small></label>
+          <button type="button" class="tog" id="t-lt" aria-pressed="false">add</button></div></div>
+        <div class="field"><div class="row"><label>pro edits<small>$40 each, never a minimum</small></label>
+          <div class="step"><button type="button" data-k="ed" data-d="-1" aria-label="fewer edits">−</button><output id="o-ed">8</output><button type="button" data-k="ed" data-d="1" aria-label="more edits">+</button></div></div></div>
+        <div class="field"><div class="row"><label>full gallery<small>$150 per shoot hour</small></label>
+          <button type="button" class="tog" id="t-gal" aria-pressed="false">add</button></div></div>
+        <div class="field"><div class="row"><label>production studio<small>3,000 sq ft · $100 / hr</small></label>
+          <button type="button" class="tog" id="t-st" aria-pressed="false">add</button></div></div>
+        <div class="field"><div class="row"><label>every JPEG + RAW<small>flash drive at wrap · $1,000 flat</small></label>
+          <button type="button" class="tog" id="t-raw" aria-pressed="false">add</button></div></div>
+      </div>
+      <div class="card accent est-out" aria-live="polite">
+        <span class="label">your estimate</span>
+        <ul class="ledger" id="est-lines"></ul>
+        <p class="fine">An estimate from the rates in this guide, before any travel, rush editing, or quoted extras. Traveling to you starts at 4 hours. Send me your build and I'll confirm it with a written quote.</p>
+        <p style="margin-top:16px"><a class="btn solid" id="est-mail" href="mailto:booking@chadlawson.info">send me this build →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 your photos -->
+<section id="photos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">07 · your photos</span><h2 class="display">your photos,<br>two ways.</h2>
+        <p class="lede">Choose how your final images come back. Pick one, or both.</p></div>
+      <span class="num">07</span>
+    </div>
+    <div class="grid2">
+      <div class="card accent reveal">
+        <div style="display:flex;justify-content:space-between;gap:10px"><span class="label">option a</span><span class="tag">you pick favorites</span></div>
+        <h3>pro edits.</h3>
+        <div class="big-price">$40<small>per image</small></div>
+        <div class="grid2" style="gap:10px;margin-top:16px">
+          <div class="photo" style="aspect-ratio:4/5"><img src="img/proedit-1.jpg" alt="pro edit example" loading="lazy"><span class="tag">pro edit examples</span></div>
+          <div class="photo" style="aspect-ratio:4/5"><img src="img/proedit-2.jpg" alt="pro edit example" loading="lazy"></div>
+        </div>
+        <ul class="arrow-list">
+          <li><b>Detailed color + lighting correction</b>, graded to the mood of your shoot</li>
+          <li><b>Full retouch:</b> skin, background, hair, wardrobe, shaping</li>
+          <li><b>Two finishes:</b> flawless or natural, your call (<a href="#edit-style">see below</a>)</li>
+          <li><b>Best for:</b> campaign images, ads, covers, hero shots</li>
+        </ul>
+      </div>
+      <div class="card accent reveal">
+        <div style="display:flex;justify-content:space-between;gap:10px"><span class="label">option b</span><span class="tag">no picking needed</span></div>
+        <h3>full gallery.</h3>
+        <div class="big-price">$150<small>per hour of shoot time</small></div>
+        <div class="card hot" style="margin-top:16px">
+          <h3>see it live first.</h3>
+          <p style="font-size:14.5px;color:#ffe9e2">Results vary with the light, the location, and the software. In my studio I shoot tethered to my laptop, so <b>you see the gallery look on your own images live and decide on the spot.</b></p>
+        </div>
+        <ul class="arrow-list">
+          <li>Every keeper, ready to post. No real edits needed? Perfect fit</li>
+          <li><b>Light retouch:</b> blemish touch-up + a quick preset grade on every image</li>
+          <li><b>Best for:</b> lots of content, on-location fashion</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card accent both reveal" style="margin-top:22px">
+      <h3 style="flex:none">or both.</h3>
+      <p>Add them together. Your strongest shots get the full retouch, and you still walk away with the whole set.<br>Example on a 3-hour shoot: 10 pro edits $400 + full gallery $450 = <b>$850 for photos.</b></p>
+    </div>
+    <div class="reveal" style="margin-top:34px">
+      <span class="label">which one is for me?</span>
+      <ul class="decide">
+        <li>I only need a few images for a campaign, ad, or launch <span class="tag r">pro edits</span></li>
+        <li>I need a lot of content to post over the next few months <span class="tag r">full gallery</span></li>
+        <li>I just want the images, no real editing needed <span class="tag r">full gallery</span></li>
+        <li>I need hero images and a big content library from the same day <span class="tag r">both</span></li>
+        <li>I'm not sure yet <span class="tag r">decide on set</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 08 edit style -->
+<section id="edit-style">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">08 · pro edits</span><h2 class="display">your edit<br>style.</h2>
+        <p class="lede">Two finishes, same price, same detail. It comes down to the look you love. No wrong answer.</p></div>
+      <span class="num">08</span>
+    </div>
+    <div class="style-row reveal" style="margin-top:0">
+      <div class="hd"><div><span class="label">style 01</span><h3 class="display">the flawless finish.</h3></div><p>Highly smoothed skin with every blemish removed, retouched to look perfect. Think of it like a glamour edit.</p></div>
+      <div class="stripscroll"><img src="img/flawless.jpg" alt="flawless finish examples" loading="lazy" style="height:clamp(160px,30vw,280px)"></div>
+    </div>
+    <div class="style-row reveal">
+      <div class="hd"><div><span class="label">style 02</span><h3 class="display">the natural finish.</h3></div><p>Fully edited, but your skin keeps its real texture, with a soft grain on top. It's what you'll see in most of my work on Instagram right now.</p></div>
+      <div class="stripscroll"><img src="img/natural.jpg" alt="natural finish examples" loading="lazy"></div>
+    </div>
+    <div class="note-band reveal" style="margin-top:30px;padding:20px 22px">
+      <h3 class="display" style="font-size:24px;margin-bottom:6px">one style per shoot.</h3>
+      Pick your finish before editing starts, and I'll edit every image from your shoot in that style. Each finish is built from the ground up, so a finished edit can't be switched to the other style. A re-edit in the other finish after delivery is billed as a new edit at <b style="color:#fff">$40 per image</b>.
+    </div>
+  </div>
+</section>
+
+<!-- 09 full gallery -->
+<section id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">09 · the full gallery</span><h2 class="display">the full<br>gallery.</h2>
+        <p class="lede">Exactly what the light retouch covers, where it shines, and when you'll want pro edits instead. None of the detailed work below comes with the gallery.</p></div>
+      <span class="num">09</span>
+    </div>
+    <div class="reveal">
+      <table class="cmp">
+        <thead><tr><th>what you get</th><th>full gallery</th><th>pro edits</th></tr></thead>
+        <tbody>
+          <tr><td>Quick preset color grade on every image, or kept natural</td><td class="y">● included</td><td class="n">○ not included</td></tr>
+          <tr><td>Detailed color + lighting correction, graded to your shoot's mood</td><td class="n">○ not included</td><td class="y">● included</td></tr>
+          <tr><td>Blemish touch-up: bumps, breakouts, small marks</td><td class="y">● included</td><td class="y">● included</td></tr>
+          <tr><td>Every keeper from the shoot, no picking</td><td class="y">● included</td><td class="n">○ not included</td></tr>
+          <tr><td>Detailed skin retouching</td><td class="n">○ not included</td><td class="y">● included</td></tr>
+          <tr><td>Background cleanup: scuffed cyc wall, seams, dirty backdrop</td><td class="n">○ not included</td><td class="y">● included</td></tr>
+          <tr><td>Stray hair removal</td><td class="n">○ not included</td><td class="y">● included</td></tr>
+          <tr><td>Wardrobe fixes: wrinkles, lint, tags, fit</td><td class="n">○ not included</td><td class="y">● included</td></tr>
+          <tr><td>Body shaping or slimming</td><td class="n">○ not included</td><td class="y">● included</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid2 reveal" style="margin-top:34px">
+      <div><span class="label">the gallery works best when</span><ul class="arrow-list"><li>You're a fashion or lifestyle brand shooting on location</li><li>The location looks good as is, no background cleanup needed</li><li>You want a lot of post-ready content, not a few flawless hero shots</li><li>You mainly want the imagery and don't need real edits</li></ul></div>
+      <div><span class="label">go with pro edits when</span><ul class="arrow-list x-list"><li>We shoot on my cyc wall or a backdrop, where scuffs and seams need cleanup</li><li>You need detail work like stray hairs or wardrobe fixes</li><li>You want body shaping or slimming</li><li>Beauty, hair, or campaign images that have to be flawless</li></ul>
+        <p class="fine">Studio shoots can still work with the gallery if you like the look as shot.</p></div>
+    </div>
+    <div class="reveal" style="margin-top:34px">
+      <span class="label">light retouch examples · on location</span>
+      <div class="gal">
+        <div class="photo"><img src="img/gallery-1.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/gallery-2.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/gallery-3.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/gallery-4.jpg" alt="" loading="lazy"></div>
+        <div class="photo"><img src="img/gallery-5.jpg" alt="" loading="lazy"></div>
+      </div>
+      <div class="card" style="margin-top:14px;padding:16px 18px"><p style="color:var(--mute);font-size:14px"><b>About these examples:</b> they were color graded with a preset applied on set while shooting on location, with basic light skin retouching. That location didn't need any background cleanup, which is why the gallery worked so well. Results change with the light, the space, and indoor versus outdoor, so treat these as the style, not a promise. The best preview is your own images, live on set.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 studio + faq -->
+<section id="studio">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">10 · the space + good to know</span><h2 class="display">the studio<br>+ faq.</h2></div>
+      <span class="num">10</span>
+    </div>
+    <div class="grid2">
+      <div class="reveal">
+        <div class="photo" style="aspect-ratio:748/800"><img src="img/studio.jpg" alt="Chad's studio in Atlanta" loading="lazy"><span class="tag">my studio · atlanta</span></div>
+        <ul class="ledger" style="margin-top:10px">
+          <li><span class="k">my studio<small>included on in-studio bookings · best for 1 to 3 subjects</small></span><span class="v">700 sq ft</span></li>
+          <li><span class="k">production studio<small>glam room, changing room, client lounge</small></span><span class="v">$100/hr</span></li>
+        </ul>
+        <span class="mini-h">inside</span>
+        <div class="chips"><span class="tag">cyclorama wall</span><span class="tag">2 glam stations</span><span class="tag">makeup / director chair</span><span class="tag">changing booth</span><span class="tag">full-body mirrors</span><span class="tag">clothing rack</span><span class="tag">steamer</span><span class="tag">microwave</span><span class="tag">live review monitor</span></div>
+        <div class="card" style="margin-top:18px;padding:16px 18px"><p style="color:var(--mute);font-size:14.5px"><b>Shooting somewhere else?</b> Off-site studios and locations are booked at your cost and add one hour for setup and breakdown.</p></div>
+      </div>
+      <div class="reveal">
+        <span class="label">frequently asked</span>
+        <details><summary>What usage rights are included?</summary><p>Basic usage: social media, your website, press, and digital promo. Merch, billboards, book covers, album or single art, stock, and resale are licensed separately after a quick consult.</p></details>
+        <details><summary>How do I choose my pro edits?</summary><p>You'll get a watermarked proofing gallery 1 to 2 business days after the shoot. Favorite your picks and email them to <a href="mailto:proofs@chadlawson.info">proofs@chadlawson.info</a>. Edits take 7 to 10 business days from there.</p></details>
+        <details><summary>Can I get the RAW files?</summary><p>Yes. $10 per file, or $1,000 flat for every JPEG and RAW from the session, handed to you on a flash drive at the end of the day.</p></details>
+        <details><summary>Is creative direction included?</summary><p>Every shoot includes a pre-production call. Full creative direction (moodboard, creative deck, shot list, call sheet) is an add-on, quoted per project.</p></details>
+        <details><summary>Do you have hair and makeup?</summary><p>I can refer MUAs and hairstylists I trust for both skill and punctuality.</p></details>
+        <details><summary>What about the BTS footage?</summary><p>Any shoot with a photo assistant includes digi cam BTS photos and unedited 4K BTS footage, since your assistant is the one capturing it. The Solo Session has no assistant, so no BTS. Footage is transferred to your hard drive on the spot at wrap. It isn't sent electronically or held after the shoot.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 booking -->
+<section id="booking">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="label">11 · next steps</span><h2 class="display">how booking<br>works.</h2></div>
+      <span class="num">11</span>
+    </div>
+    <ol class="steps reveal">
+      <li><span class="n">01</span><span class="t">inquire</span><span class="d">Email me your date, idea, and which package (or custom build) you're leaning toward.</span></li>
+      <li><span class="n">02</span><span class="t">quote</span><span class="d">You get a clear, itemized quote. Adjust anything until it fits.</span></li>
+      <li><span class="n">03</span><span class="t">lock it in</span><span class="d">Sign the contract and pay the 50% non-refundable retainer. Until then, dates are first come, first served.</span></li>
+      <li><span class="n">04</span><span class="t">pre-pro call</span><span class="d">We lock in vision, wardrobe, and the shot list.</span></li>
+      <li><span class="n">05</span><span class="t">shoot day</span><span class="d">The remaining 50% is due day-of. We shoot, you review live, and if you have an assistant, BTS goes on your drive.</span></li>
+      <li><span class="n">06</span><span class="t">proofing gallery</span><span class="d">Your watermarked gallery lands 1 to 2 business days after the shoot.</span></li>
+      <li><span class="n">07</span><span class="t">final images</span><span class="d">Pro edits in 7 to 10 business days from your picks. Full gallery on the same timeline.</span></li>
+    </ol>
+    <div class="grid2 reveal" style="margin-top:30px">
+      <div class="card accent"><span class="label">payment</span><p style="color:var(--mute)"><b>Zelle or ACH:</b> no fee. <b>Card:</b> 3% fee. 50% retainer to book, 50% on shoot day.</p></div>
+      <div class="card accent"><span class="label">turnaround</span><p style="color:var(--mute)">Proofs in <b>1 to 2 business days</b> after the shoot. Final images in <b>7 to 10 business days</b>. Rush is available, priced by image count and detail.</p></div>
+    </div>
+    <div class="card accent reveal" style="margin-top:18px"><span class="label">traveling to you</span><p style="color:var(--mute)">Happy to come to you. Travel bookings start at a <b>half day: 4 hours of photographer labor minimum</b>, and the deliverables are built around what you need. To keep everything smooth, <b>I book my own flight and one-night hotel</b> with my preferred airline and hotels, then add the exact travel cost to your quote. To lock in a travel date, <b>the full travel amount plus the 50% shoot retainer is due up front.</b> Those travel funds go straight to securing my flight and hotel, so they're non-refundable.</p></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-grid">
+    <div class="reveal">
+      <span class="label">ready when you are</span>
+      <h2 class="display">let's make<br>something<span class="dot">.</span></h2>
+      <div class="links">
+        <a class="btn solid" href="mailto:booking@chadlawson.info?subject=Booking%20inquiry">booking@chadlawson.info</a>
+        <a class="btn" href="https://instagram.com/chadlawsonphotos">@chadlawsonphotos</a>
+        <a class="btn" href="https://www.chadlawson.photos">www.chadlawson.photos</a>
+        <a class="btn" href="chad-lawson-pricing-guide-2027.pdf" download>download pdf ↓</a>
+      </div>
+    </div>
+    <div class="photo reveal" style="aspect-ratio:2/3"><img src="img/chad-end.jpg" alt="Chad Lawson" loading="lazy"></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span><img src="img/logo.png" alt="">chad lawson photography · pricing guide 2027</span><span>booking@chadlawson.info</span></div></footer>
+
+<script>
+(function(){
+  // reveal on scroll
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  } else els.forEach(function(el){el.classList.add('in');});
+
+  // active nav link
+  var links=[].slice.call(document.querySelectorAll('.nav a'));
+  var map={}; links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var alias={'package-details':'packages'};
+  if('IntersectionObserver' in window){
+    var so=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(!e.isIntersecting) return;
+      var id=alias[e.target.id]||e.target.id, a=map[id]; if(!a) return;
+      links.forEach(function(l){l.classList.remove('on');}); a.classList.add('on');
+      var nav=a.parentNode; nav.scrollTo({left:a.offsetLeft-nav.clientWidth/2+a.clientWidth/2,behavior:'smooth'});
+    });},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('main section[id]').forEach(function(s){so.observe(s);});
+  }
+
+  // estimator
+  var s={hrs:2,ast:1,ed:8,lt:false,gal:false,st:false,raw:false};
+  var fmt=function(n){return '$'+n.toLocaleString('en-US',{maximumFractionDigits:2});};
+  var hr=function(n){return (n%1? n.toFixed(1):n)+(n===1?' hr':' hrs');};
+  function lim(){s.hrs=Math.max(1.5,Math.min(12,s.hrs));s.ast=Math.max(0,Math.min(4,s.ast));s.ed=Math.max(0,Math.min(200,s.ed));}
+  function render(){
+    lim();
+    document.getElementById('o-hrs').textContent=hr(s.hrs);
+    document.getElementById('o-ast').textContent=s.ast;
+    document.getElementById('o-ed').textContent=s.ed;
+    var L=[],t=0;
+    function add(k,sub,v){L.push([k,sub,v]);t+=v;}
+    add('photographer',hr(s.hrs)+' × $300',s.hrs*300);
+    if(s.ast) add(s.ast>1?'photo assistants ('+s.ast+')':'photo assistant',(s.ast>1?s.ast+' × ':'')+hr(s.hrs+1)+' × $25 · includes setup',s.ast*(s.hrs+1)*25);
+    if(s.lt) add('lighting technician','flat rate for the day',750);
+    if(s.ed) add('pro edits',s.ed+' images × $40',s.ed*40);
+    if(s.gal) add('full gallery',hr(s.hrs)+' × $150',s.hrs*150);
+    if(s.st) add('production studio',hr(s.hrs)+' × $100',s.hrs*100);
+    if(s.raw) add('every JPEG + RAW','flash drive at wrap',1000);
+    var ul=document.getElementById('est-lines'); ul.innerHTML='';
+    L.forEach(function(l){var li=document.createElement('li');li.innerHTML='<span class="k"></span><span class="v"></span>';li.firstChild.textContent=l[0];var sm=document.createElement('small');sm.textContent=l[1];li.firstChild.appendChild(sm);li.lastChild.textContent=fmt(l[2]);ul.appendChild(li);});
+    if(s.ast && s.hrs>=3){var li=document.createElement('li');li.innerHTML='<span class="k">digi cam bts photos + 4k bts footage<small>shot by your assistant · on your drive at wrap</small></span><span class="v inc">included</span>';ul.appendChild(li);}
+    var tl=document.createElement('li');tl.className='total';tl.innerHTML='<span class="k">estimated total</span><span class="v"></span>';tl.lastChild.textContent=fmt(t);ul.appendChild(tl);
+    var body='Hey Chad, here is the shoot I built from your pricing guide:\n\n'+L.map(function(l){return '- '+l[0]+' ('+l[1]+'): '+fmt(l[2]);}).join('\n')+'\n\nEstimated total: '+fmt(t)+'\n\nDate: \nIdea: \n';
+    document.getElementById('est-mail').href='mailto:booking@chadlawson.info?subject='+encodeURIComponent('Custom shoot build')+'&body='+encodeURIComponent(body);
+  }
+  document.querySelectorAll('.step button').forEach(function(b){b.addEventListener('click',function(){s[b.dataset.k]+=parseFloat(b.dataset.d);render();});});
+  [['t-lt','lt'],['t-gal','gal'],['t-st','st'],['t-raw','raw']].forEach(function(p){var b=document.getElementById(p[0]);b.addEventListener('click',function(){s[p[1]]=!s[p[1]];b.classList.toggle('on',s[p[1]]);b.setAttribute('aria-pressed',s[p[1]]);b.textContent=s[p[1]]?'added ✓':'add';render();});});
+  render();
+})();
+</script>
+</body>
+</html>
